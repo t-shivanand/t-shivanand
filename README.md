@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am Databricks certified Data Engineer having 5+ years of experience in<br>Big Data , AWS,  and Databricks solutions .<br> Experience in<br>managing terabytes of compliance data for critica healthcarel<br>insurance, retail domain , worked on python spark emr sql extensively , databricks and 20+ aws data related services are my expertise.<br><br>I am also working on LLM agent for healthcare domain to help US healthcare professionals <br><br>In future i want to work on AI in data engineering .<br>
+I am Databricks certified Data Engineer having 5+ years of experience in Big Data , AWS,  and Databricks solutions .Experience in<br>managing terabytes of compliance data for critica healthcarel<br>insurance, retail domain , worked on python spark emr sql extensively , databricks and 20+ aws data related services are my expertise.<br><br>I am also working on LLM agent for healthcare domain to help US healthcare professionals <br><br>In future i want to work on AI in data engineering .<br>
 
 
 ## 🌐 Socials:
